@@ -6,6 +6,12 @@ An unofficial alternative interface for Faust's FX TRAIN pack for the Teenage En
 
 *Actual OP-1 Field screenshot of the version 46 oscilloscope interface.*
 
+## Download
+
+The precompiled version 46 pack will be available from the [GitHub Releases page](https://github.com/iofthebehodler/fx-train-oscilloscope/releases) once the first release is published.
+
+**Installation:** Requires open-field on OP-1 Field (OS 1.7.3). Back up your existing FX TRAIN pack, then replace it with the downloaded `fx train.pack` using the normal open-field installation procedure. Do not install both variants simultaneously.
+
 ## Features
 
 - Four color-coded oscilloscope sections, derived from the audio samples at the respective effect stages.
