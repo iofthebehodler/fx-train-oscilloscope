@@ -8,9 +8,11 @@ An unofficial alternative interface for Faust's FX TRAIN pack for the Teenage En
 
 ## Download
 
-The precompiled version 46 pack will be available from the [GitHub Releases page](https://github.com/iofthebehodler/fx-train-oscilloscope/releases) once the first release is published.
+[![Download FX TRAIN v46](https://img.shields.io/badge/Download-FX%20TRAIN%20v46-238636?style=for-the-badge&logo=github)](https://github.com/iofthebehodler/fx-train-oscilloscope/releases/download/v46/fx.train.pack)
 
-**Installation:** Requires open-field on OP-1 Field (OS 1.7.3). Back up your existing FX TRAIN pack, then replace it with the downloaded `fx train.pack` using the normal open-field installation procedure. Do not install both variants simultaneously.
+[Direct download (.pack)](https://github.com/iofthebehodler/fx-train-oscilloscope/releases/download/v46/fx.train.pack) · [Release notes](https://github.com/iofthebehodler/fx-train-oscilloscope/releases/tag/v46)
+
+**Installation:** Requires open-field on OP-1 Field (OS 1.7.3). GitHub serves the asset as `fx.train.pack`; rename it to `fx train.pack` before installation. Back up and replace your existing FX TRAIN pack using the normal open-field installation procedure. Do not install both variants simultaneously.
 
 ## Features
 
